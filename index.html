@@ -960,7 +960,7 @@ if (typeof window !== 'undefined'){
    예) var FULL_REPORT_URL = "https://kmong.com/gig/000000";
    빈 값이면 "크몽 심사 완료 후 오픈 예정 · 사전 오픈 안내" 상태로 표시됩니다.
    ------------------------------------------------------------ */
-var FULL_REPORT_URL = "";
+var FULL_REPORT_URL = "https://donchuwolja.gumroad.com/l/saju-2027-kr";
 
 var E = window.SajuEngine;
 var ELEM_CLS = ['wood','fire','earth','metal','water'];
@@ -1279,7 +1279,7 @@ function initLockCta(){
   if (!box) return;
   if (FULL_REPORT_URL){
     box.innerHTML =
-      '<a class="btn gold big" href="' + esc(FULL_REPORT_URL) + '" target="_blank" rel="noopener noreferrer">전체 리포트 보러 가기 →</a>' +
+      '<a class="btn gold big" href="' + esc(FULL_REPORT_URL) + '" target="_blank" rel="noopener noreferrer">전체 6쪽 리포트·생성기 받기 ($5) →</a>' +
       '<p class="lock-note">크몽에서 <b>정미년 사주록</b>을 만나보세요.</p>';
   } else {
     box.innerHTML =
