@@ -415,10 +415,10 @@ button{font-family:inherit}
 <div class="modal" id="soon-modal" role="dialog" aria-modal="true" aria-labelledby="soon-title" aria-hidden="true">
   <div class="modal-bg" data-close></div>
   <div class="modal-card">
-    <div class="modal-eyebrow">사전 오픈 안내</div>
-    <h3 id="soon-title">전체 리포트는 곧 크몽에서 열려요</h3>
-    <p>2027 정미년 사주·신년운세 전체 리포트(A4 6쪽 PDF)는 크몽 등록 심사가 끝나면 오픈됩니다. 심사가 완료되면 이 페이지의 버튼이 <b>전체 리포트 보러 가기</b>로 바뀌어요.</p>
-    <p>지금 이 페이지 링크를 저장해 두시면, 오픈 후에도 같은 링크로 바로 확인하실 수 있어요.</p>
+    <div class="modal-eyebrow">전체 리포트 안내</div>
+    <h3 id="soon-title">전체 리포트는 Gumroad에서 받아보세요</h3>
+    <p>2027 정미년 사주·신년운세 전체 리포트(A4 6쪽 PDF)와 생성기는 Gumroad에서 바로 받아보실 수 있어요. 이 페이지의 <b>전체 6쪽 리포트·생성기 받기 ($5)</b> 버튼을 누르면 Gumroad로 이동합니다.</p>
+    <p>이 페이지 링크를 저장해 두시면 나중에도 같은 주소로 바로 확인하실 수 있어요.</p>
     <div class="modal-btns">
       <button type="button" class="btn copy" id="btn-copy-page">페이지 링크 복사</button>
       <button type="button" class="btn primary" data-close>닫기</button>
@@ -955,10 +955,9 @@ if (typeof window !== 'undefined'){
 'use strict';
 
 /* ------------------------------------------------------------
-   설정: 크몽 심사 완료 후 전체 리포트 판매 페이지 URL을 여기에 넣으면
-   잠긴 리포트 영역의 버튼이 자동으로 '전체 리포트 보러 가기' 링크로 바뀝니다.
-   예) var FULL_REPORT_URL = "https://kmong.com/gig/000000";
-   빈 값이면 "크몽 심사 완료 후 오픈 예정 · 사전 오픈 안내" 상태로 표시됩니다.
+   설정: 전체 리포트 판매 페이지 URL(현재 Gumroad)
+   잠긴 리포트 영역의 버튼이 이 주소로 바로 연결됩니다.
+   빈 값이면 "전체 리포트 준비 중 · 사전 오픈 안내" 상태로 표시됩니다.
    ------------------------------------------------------------ */
 var FULL_REPORT_URL = "https://donchuwolja.gumroad.com/l/saju-2027-kr";
 
@@ -1280,12 +1279,12 @@ function initLockCta(){
   if (FULL_REPORT_URL){
     box.innerHTML =
       '<a class="btn gold big" href="' + esc(FULL_REPORT_URL) + '" target="_blank" rel="noopener noreferrer">전체 6쪽 리포트·생성기 받기 ($5) →</a>' +
-      '<p class="lock-note">크몽에서 <b>정미년 사주록</b>을 만나보세요.</p>';
+      '<p class="lock-note">Gumroad에서 <b>정미년 사주록</b> 전체 6쪽 PDF·생성기를 바로 받으실 수 있어요.</p>';
   } else {
     box.innerHTML =
-      '<div class="soon-badge"><i></i>크몽 심사 완료 후 오픈 예정</div>' +
+      '<div class="soon-badge"><i></i>전체 리포트 준비 중</div>' +
       '<button type="button" class="btn gold big" id="btn-soon">사전 오픈 안내 보기</button>' +
-      '<p class="lock-note">전체 리포트는 곧 크몽에서 열려요. 오픈되면 이 페이지에서 바로 안내해 드립니다.</p>';
+      '<p class="lock-note">전체 리포트는 곧 열려요. 오픈되면 이 페이지에서 바로 안내해 드립니다.</p>';
     var b = $('#btn-soon');
     if (b) b.addEventListener('click', function(){ openModal(true); });
   }
