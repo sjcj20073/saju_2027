@@ -1439,7 +1439,8 @@ function analyzeLove(d){
     'gwan':'약속한 시간과 말을 지키는 사람을 보세요 — 올해는 책임 있는 태도가 인연을 오래 갑니다.',
     'bi':'친구와 연인 사이의 선을 먼저 정하고, 질투가 올라올 때는 말하기 전에 하루 기다리세요.'
   }[kind];
-  return { headline: headline, paras: [chartBase(d) + ' ' + chartElemLine(d), reading2], strength: st, caution: ca, action: act, tags: [(kind === 'star' ? starName + ' 세운' : kind === 'hap' ? '합(合) 세운' : groupOfGod(d.seun.ganGod) + ' 세운'), d.seun.ganGod, d.seun.zhiGod, d.strength.label] };
+  var kindTag = { star: starName + ' 세운', hap: '합(合) 세운', sik: '식상 세운', in: '인성 세운', jae: '재성 세운', gwan: '관성 세운', bi: '비겁 세운' }[kind];
+  return { headline: headline, paras: [chartBase(d) + ' ' + chartElemLine(d), reading2], strength: st, caution: ca, action: act, tags: [kindTag, d.seun.ganGod, d.seun.zhiGod, d.strength.label] };
 }
 
 /* ---------- 🧭 종합 신년운세 ---------- */
